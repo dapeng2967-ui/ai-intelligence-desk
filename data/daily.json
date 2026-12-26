@@ -2,7 +2,7 @@
   "version": 2,
   "label": "AI Daily Brief",
   "date": "2026 年 12 月 26 日",
-  "updatedAt": "2026-12-26 06:29（北京时间）",
+  "updatedAt": "2026-12-26 12:38（北京时间）",
   "title": "今天值得关注的 AI 情报",
   "summary": "先扫快讯，再看重点判断。内容覆盖海外模型与产品、AI 编程、影像创作、AI 硬件和中文科技媒体信号。",
   "signals": [
@@ -169,15 +169,15 @@
       "askDev": "我们能否保留真实素材与 AI 生成素材的链路？能否让用户关闭、回退或标识 AI 修改？弱网/端侧能做哪部分？"
     },
     {
-      "id": "20261226-10-smartglassesrobota",
+      "id": "20261226-10-早报gta6开售评分破纪录大疆多款相",
       "category": "AI 硬件",
       "badge": "端侧 / 设备",
-      "title": "Smart glasses & robot arms: What Apple has planned for AI hardware",
+      "title": "早报｜GTA6开售，评分破纪录/大疆多款相机涨价/豆包工作三个月日活破800万",
       "source": {
-        "name": "AppleInsider",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcnFYWFpnWHQzT0FlQ2xQalA0Zk9DNHAyem1tWXdFNEhUS0V2V3MtZ2dRNXZfMUdlVHRINFZ1bzhBSEp6Skx2czhzTW9FYjljVWtuYVFnQUthd3NCLWYwbGJjcnZCNnlhdTFnVi1jUkF3RUJCM2JHUGFaS0ZCa2Y2c0QwdF96a011dXJWZ2RDTjRlZklmc3ViRVM0eGIxUHhRTXptSU5aVHd3Zw?oc=5"
+        "name": "爱范儿",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAxT1E3eG1ZT3BDcXNaVGI5cXpHUWtQT2Rzd0ZudGxGcUhTSWE1VDV3Q3VwSFJtUFVqZWNxZlRUcXhrT2c?oc=5"
       },
-      "publishedAt": "2026-12-19 02:52",
+      "publishedAt": "2026-11-19 16:00",
       "score": 91,
       "oneLine": "AI 硬件的价值不在于塞一个聊天入口，而在于设备能理解状态、场景、传感器和可执行动作。",
       "judgment": "这是你软硬结合背景最该长期关注的方向：端侧、云端和设备上下文的分工，会直接决定体验是否可用。",
@@ -205,16 +205,16 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20261226-12-anthropic为claudeco",
+      "id": "20261226-12-2026年最好的codingagen",
       "category": "AI 编程",
       "badge": "开发工具",
-      "title": "Anthropic为Claude Code加入跨项目通信支持，用户不用再当AI的“传话筒”",
+      "title": "2026 年，最好的 Coding Agent，是让用户忘记 Coding 这件事",
       "source": {
-        "name": "凤凰网科技",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mZ2I2ZGJMRXI0aUdNcU93S0g1cEl4LVhTclNxc0dWY2RVZTFUYnZxQmw4M1E4bkoxNnRVd1NGQ2lGSHl6U3cyZktTWG0?oc=5"
+        "name": "36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DVUpZUWhscWpvd0hxMlZzZVVDTTJ2R0JtbXdONWRwbmVfUW1yaE9NdnZhVkNjeE00RVdTVnhNM3ZkVWRoWmZrU2piUHlfdw?oc=5"
       },
-      "publishedAt": "2026-12-24 15:39",
-      "score": 110,
+      "publishedAt": "2026-12-23 19:51",
+      "score": 107,
       "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
       "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
       "capability": "能力边界正在从“写一段代码”推进到“处理一个小任务”。真正要看的是它是否能稳定读懂上下文、定位文件、修改后自检。",
@@ -259,16 +259,16 @@
       "askDev": "我们能否保留真实素材与 AI 生成素材的链路？能否让用户关闭、回退或标识 AI 修改？弱网/端侧能做哪部分？"
     },
     {
-      "id": "20261226-15-早报gta6开售评分破纪录大疆多款相",
+      "id": "20261226-15-deepmind推出geminiro",
       "category": "AI 硬件",
       "badge": "端侧 / 设备",
-      "title": "早报｜GTA6开售，评分破纪录/大疆多款相机涨价/豆包工作三个月日活破800万",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
       "source": {
-        "name": "爱范儿",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAxT1E3eG1ZT3BDcXNaVGI5cXpHUWtQT2Rzd0ZudGxGcUhTSWE1VDV3Q3VwSFJtUFVqZWNxZlRUcXhrT2c?oc=5"
+        "name": "InfoQ.cn",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4bjFjWmo1bW1scFctNS05aU5VWUhMZmhrcDFITWg2WGVLaDlRVjZnR3h2bkRaZjkzdWxmQmhqQzFoUkFha0QxTVhENVI1cGhsNUVVM0wtcXBkdFpVMXc?oc=5"
       },
-      "publishedAt": "2026-11-19 16:00",
-      "score": 91,
+      "publishedAt": "2026-12-05 16:00",
+      "score": 87,
       "oneLine": "AI 硬件的价值不在于塞一个聊天入口，而在于设备能理解状态、场景、传感器和可执行动作。",
       "judgment": "这是你软硬结合背景最该长期关注的方向：端侧、云端和设备上下文的分工，会直接决定体验是否可用。",
       "capability": "端侧模型、传感器理解、语音交互和云端复杂推理正在组合成新的设备体验。",
@@ -277,16 +277,16 @@
       "askDev": "哪些信息必须端侧处理？哪些可以上云？延迟预算是多少？误识别会造成什么后果？离线时如何降级？"
     },
     {
-      "id": "20261226-16-2026年最好的codingagen",
+      "id": "20261226-16-anthropic为claudeco",
       "category": "AI 编程",
       "badge": "开发工具",
-      "title": "2026 年，最好的 Coding Agent，是让用户忘记 Coding 这件事",
+      "title": "Anthropic为Claude Code推出语音对话功能",
       "source": {
-        "name": "36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DVUpZUWhscWpvd0hxMlZzZVVDTTJ2R0JtbXdONWRwbmVfUW1yaE9NdnZhVkNjeE00RVdTVnhNM3ZkVWRoWmZrU2piUHlfdw?oc=5"
+        "name": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUNsNGIwampCQmNrMVVuU25UT0dibEhNV25DMVo3NG1iVmYtN0pHZ1o0dm9CV0M4eExBQnNtUFl3UVFYZFJSejFNTjliMEQzYjdkOHlSM1BuZFlueWR2MVliVHg4SjVCSDNxV0k2bDBvb215Q011NWlDdjR2U1Jsdw?oc=5"
       },
-      "publishedAt": "2026-12-23 19:51",
-      "score": 107,
+      "publishedAt": "2026-12-16 08:05",
+      "score": 106,
       "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
       "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
       "capability": "能力边界正在从“写一段代码”推进到“处理一个小任务”。真正要看的是它是否能稳定读懂上下文、定位文件、修改后自检。",
@@ -340,7 +340,7 @@
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qN3IzRXhwcWhtZnpyc25GeEg1SV9NYWt4YVNWM3dhU2JEeUlSTGFuYktWbUF2MENvalItQVU5a0s0NXlwOU9XZG5fX0x0TzUyaHhUcHY1b0JNMmRaTFNJMnQyc1R5TUk1NkhQVDI5QkZZQQ?oc=5"
       },
       "publishedAt": "2026-12-23 09:58",
-      "score": 101,
+      "score": 97,
       "oneLine": "这类动态的重点是模型能力边界是否变化：更会推理、更会用工具、更懂多模态，还是成本/速度发生变化。",
       "judgment": "模型新闻不要只看名字和榜单，要追问它新增了哪类真实任务能力，以及是否已经可用、可稳定复现。",
       "capability": "模型能力通常体现在上下文长度、推理、工具调用、多模态输入输出、代码能力、成本和延迟这些维度。",
@@ -547,13 +547,13 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261226-31-cursor改名为grokbuild",
+      "id": "20261226-31-马斯克把cursor干没了",
       "category": "AI 编程",
       "badge": "开发工具",
-      "title": "Cursor 改名为 Grok Build，重写后的新版本速度最高提升到 10 倍",
+      "title": "马斯克，把“Cursor”干没了",
       "source": {
-        "name": "OSCHINA",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVG5oRi1ZcjBPa1FxVmxRejFfRjVxWWVyamRTRWhiSnBQV2haVU92Q0NuSUdYckNoY3JLcXhNNlhzSXZxcllNOXRucm5leXRGcjZUb21LZ1MxVXBUX2hka2VnR1FlWjhLSFMxcw?oc=5"
+        "name": "智东西",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jeGwyeEJqRlh2RFZ2dWNpenAybjZGWTdjZmpHQVRrS2xzRnJBYzg4d2RnRnlvb2xVRXVmYm5XNXNxYWZMRWtHYw?oc=5"
       },
       "publishedAt": "2026-12-01 16:00",
       "score": 94,
@@ -607,7 +607,7 @@
       "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
       "source": {
         "name": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVE?oc=5"
       },
       "publishedAt": "2026-12-11 16:00",
       "score": 87,
