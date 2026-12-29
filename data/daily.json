@@ -2,7 +2,7 @@
   "version": 2,
   "label": "AI Daily Brief",
   "date": "2026 年 12 月 29 日",
-  "updatedAt": "2026-12-29 09:29（北京时间）",
+  "updatedAt": "2026-12-29 22:33（北京时间）",
   "title": "今天值得关注的 AI 情报",
   "summary": "先扫快讯，再看重点判断。内容覆盖海外模型与产品、AI 编程、影像创作、AI 硬件和中文科技媒体信号。",
   "signals": [
@@ -51,7 +51,7 @@
         "name": "Fortune",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUVg2c19ob0NJX2NQbkhOM3U3MEpIZm5KT1ItYzlERFhBQUpsQ3JQeGdqQnRqRUJPU2UtSF90TGF1UVlORHdoNGpqZW1qQUZza1ZmRlVpeWpLRmpVdEdocTF5N215UG05ZFFvTERPRWN3UTAzUm5kZjREYTR3WGUwbjFteDhUWDlraGNCOFJ6M1U2QWFaaVoxaXgzUG5SeEM2S3RWN0VmX2FQVF9EczItdnFMLV9ZUE00V0lJaHRDbFVCSHVpazlv?oc=5"
       },
-      "publishedAt": "2026-12-22 04:30",
+      "publishedAt": "2026-12-21 16:00",
       "score": 97,
       "oneLine": "AI 应用更新的核心不是“加了 AI”，而是它替用户完成了哪一步、在什么时机介入、用户如何控制。",
       "judgment": "产品经理要看的是任务链路是否真的变短，而不是宣传里的一次成功演示。",
@@ -61,16 +61,16 @@
       "askDev": "这个功能依赖哪些用户数据？结果如何解释？用户能否编辑/撤回？成本是否支持高频使用？"
     },
     {
-      "id": "20261229-04-10bestaivideogener",
+      "id": "20261229-04-midjourneypricing2",
       "category": "影像/创作",
       "badge": "图像 / 视频",
-      "title": "10 Best AI Video Generators (2026) Tested & Ranked",
+      "title": "Midjourney Pricing 2026: $10 to $120, No Free Trial",
       "source": {
         "name": "Fello AI",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zbjFWTTk5Z0xpZ184T2V4cjNGeDRoekNzQ3IxaXZCeXhHeWRXNWpXSzROQ1BRZDlwMzZxQXBlSnNnVWplWG13eFh5ZlBWVl9SZElmbnhOcEVhZS1JYmxWRHRFRndJd2dsQkQ4b2hsOEtLMVRMLUE?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00RDA5X29TVTV5M29fWFZJTnpTa2wzcjA0SWs2ZE8zYzFjTDQ5R2FpVFJpNXl6YUJFOUkxR1AyRmhuVjFmcVhKaXpseXZtRDNq?oc=5"
       },
-      "publishedAt": "2026-12-26 16:00",
-      "score": 100,
+      "publishedAt": "2026-12-29 19:00",
+      "score": 98,
       "oneLine": "影像 AI 的重点正在从单次生成，转向围绕真实素材的整理、改写、包装和多版本创作。",
       "judgment": "对运动相机类产品，机会不是替用户虚构经历，而是帮用户更快找到真实高光、完成表达，并清楚标识 AI 参与部分。",
       "capability": "模型正在增强图像、视频、文字、声音之间的跨模态生成与编辑能力，适合做素材理解、风格化包装和故事板探索。",
@@ -97,16 +97,16 @@
       "askDev": "哪些信息必须端侧处理？哪些可以上云？延迟预算是多少？误识别会造成什么后果？离线时如何降级？"
     },
     {
-      "id": "20261229-06-从一人公司到睡大觉2026年的ai大",
+      "id": "20261229-06-把用户当贼防的claude开始偷偷对",
       "category": "模型/新能力",
       "badge": "模型迭代",
-      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+      "title": "把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」",
       "source": {
-        "name": "爱范儿",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1IVG1aMjRya0NQVnhmRlcyWHZXSFBUdmNnTnc5OWFvblJyWDJXNHdnYy1Fa1Z5bG5ZSTBHNmZKZ2lTSDQ?oc=5"
+        "name": "极客公园",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83U0dobDFIbWtDLWZVRDNBQ3hlUVdyVW56Z1owaXpndHVCUjg5aExVaTdUdGtDWWpfWWxNRllSMDBZZTdRV1dkZFRaMGU?oc=5"
       },
-      "publishedAt": "2026-12-24 13:37",
-      "score": 105,
+      "publishedAt": "2026-12-29 00:34",
+      "score": 107,
       "oneLine": "这类动态的重点是模型能力边界是否变化：更会推理、更会用工具、更懂多模态，还是成本/速度发生变化。",
       "judgment": "模型新闻不要只看名字和榜单，要追问它新增了哪类真实任务能力，以及是否已经可用、可稳定复现。",
       "capability": "模型能力通常体现在上下文长度、推理、工具调用、多模态输入输出、代码能力、成本和延迟这些维度。",
@@ -151,16 +151,16 @@
       "askDev": "这个功能依赖哪些用户数据？结果如何解释？用户能否编辑/撤回？成本是否支持高频使用？"
     },
     {
-      "id": "20261229-09-discoverthebestaiv",
+      "id": "20261229-09-10bestaivideogener",
       "category": "影像/创作",
       "badge": "图像 / 视频",
-      "title": "Discover the Best AI Video Generator Platforms for Creating Tennis Videos",
+      "title": "10 Best AI Video Generators (2026) Tested & Ranked",
       "source": {
-        "name": "World Tennis Magazine",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkJGblNFWW5zbk55ZzQ3LWtHRFZsRzhpUVhDdmN4NHlFdUpPcGtZVU1wdVVubkpGcFhlY042dHJpeDdmRXdtRTdwNVF6ZV96d2JIMmp4Tm1ucXZQc2VpNFNLMVR4anhFcDl2Q2NXbl96WXVpOGZwS2FoU29oZ3ZTNElwbUNoUjBaWUxxTU9jUEJXblU1VE1nQ1dwMU9JSHdZQWhaU2x6cW5HZw?oc=5"
+        "name": "Fello AI",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zbjFWTTk5Z0xpZ184T2V4cjNGeDRoekNzQ3IxaXZCeXhHeWRXNWpXSzROQ1BRZDlwMzZxQXBlSnNnVWplWG13eFh5ZlBWVl9SZElmbnhOcEVhZS1JYmxWRHRFRndJd2dsQkQ4b2hsOEtLMVRMLUE?oc=5"
       },
-      "publishedAt": "2026-11-28 16:00",
-      "score": 86,
+      "publishedAt": "2026-12-26 16:00",
+      "score": 96,
       "oneLine": "影像 AI 的重点正在从单次生成，转向围绕真实素材的整理、改写、包装和多版本创作。",
       "judgment": "对运动相机类产品，机会不是替用户虚构经历，而是帮用户更快找到真实高光、完成表达，并清楚标识 AI 参与部分。",
       "capability": "模型正在增强图像、视频、文字、声音之间的跨模态生成与编辑能力，适合做素材理解、风格化包装和故事板探索。",
@@ -187,15 +187,15 @@
       "askDev": "哪些信息必须端侧处理？哪些可以上云？延迟预算是多少？误识别会造成什么后果？离线时如何降级？"
     },
     {
-      "id": "20261229-11-chinasdeepseekmays",
+      "id": "20261229-11-从一人公司到睡大觉2026年的ai大",
       "category": "模型/新能力",
       "badge": "模型迭代",
-      "title": "China’s DeepSeek May Start Charging Users for AI Chat Services, Report Says",
+      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
       "source": {
-        "name": "Yicai Global",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0N0N2NzR041UnA3dWtOSVlYZXFQRGFDS2VsVTJCWWp2ZDBnQW9RdzlTdk5vYnpSMXFOWUpibHhsMHdOc0wyNDR1X1pmYk9PU2JYR3l2NFVnWFVhazhIVHpwTU13dDdnQzA0Ql9EaEw5YVd0M3VSc1I4OGJpSTY5a21qTVlXNklzXzBuRFhoa3FoeExNOEpzS2t3VDNLN3l4LXduUjlHVjJPdw?oc=5"
+        "name": "爱范儿",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1IVG1aMjRya0NQVnhmRlcyWHZXSFBUdmNnTnc5OWFvblJyWDJXNHdnYy1Fa1Z5bG5ZSTBHNmZKZ2lTSDQ?oc=5"
       },
-      "publishedAt": "2026-12-22 19:10",
+      "publishedAt": "2026-12-24 13:37",
       "score": 105,
       "oneLine": "这类动态的重点是模型能力边界是否变化：更会推理、更会用工具、更懂多模态，还是成本/速度发生变化。",
       "judgment": "模型新闻不要只看名字和榜单，要追问它新增了哪类真实任务能力，以及是否已经可用、可稳定复现。",
@@ -205,16 +205,16 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20261229-12-claudecode免登录接入dee",
+      "id": "20261229-12-anthropic为claudeco",
       "category": "AI 编程",
       "badge": "开发工具",
-      "title": "Claude Code免登录接入DeepSeek：环境变量配置与跨平台实操指南",
+      "title": "Anthropic为Claude Code推出语音对话功能",
       "source": {
-        "name": "CSDN",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zVlVFeWhYc0hSWFdnWFpsLVJvQzdReWtVOWpaOWlwdWdPQkFISE9mUlRYZEVwMkVuclJEM0NIQ0xwSGp0R0lzNEZRVDZSS1N5SFhBWW1QWEQ1T09VUzZF?oc=5"
+        "name": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUNsNGIwampCQmNrMVVuU25UT0dibEhNV25DMVo3NG1iVmYtN0pHZ1o0dm9CV0M4eExBQnNtUFl3UVFYZFJSejFNTjliMEQzYjdkOHlSM1BuZFlueWR2MVliVHg4SjVCSDNxV0k2bDBvb215Q011NWlDdjR2U1Jsdw?oc=5"
       },
-      "publishedAt": "2026-11-23 19:06",
-      "score": 104,
+      "publishedAt": "2026-12-16 08:05",
+      "score": 106,
       "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
       "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
       "capability": "能力边界正在从“写一段代码”推进到“处理一个小任务”。真正要看的是它是否能稳定读懂上下文、定位文件、修改后自检。",
@@ -241,15 +241,15 @@
       "askDev": "这个功能依赖哪些用户数据？结果如何解释？用户能否编辑/撤回？成本是否支持高频使用？"
     },
     {
-      "id": "20261229-14-aivideopricingcomp",
+      "id": "20261229-14-discoverthebestaiv",
       "category": "影像/创作",
       "badge": "图像 / 视频",
-      "title": "AI Video Pricing: Compare Synthesia & Invideo AI",
+      "title": "Discover the Best AI Video Generator Platforms for Creating Tennis Videos",
       "source": {
-        "name": "AIMultiple",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yZnlDSnFBTHFSWENtMXIzc0hDMGZxRG5RVzBiZkRGSWdaaF9mTkNrVnR5VzFnTFE0TkMxLV9xdHR2dWRrMmJrX0loeWVIS0Mz?oc=5"
+        "name": "World Tennis Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkJGblNFWW5zbk55ZzQ3LWtHRFZsRzhpUVhDdmN4NHlFdUpPcGtZVU1wdVVubkpGcFhlY042dHJpeDdmRXdtRTdwNVF6ZV96d2JIMmp4Tm1ucXZQc2VpNFNLMVR4anhFcDl2Q2NXbl96WXVpOGZwS2FoU29oZ3ZTNElwbUNoUjBaWUxxTU9jUEJXblU1VE1nQ1dwMU9JSHdZQWhaU2x6cW5HZw?oc=5"
       },
-      "publishedAt": "2026-11-16 16:00",
+      "publishedAt": "2026-11-28 16:00",
       "score": 86,
       "oneLine": "影像 AI 的重点正在从单次生成，转向围绕真实素材的整理、改写、包装和多版本创作。",
       "judgment": "对运动相机类产品，机会不是替用户虚构经历，而是帮用户更快找到真实高光、完成表达，并清楚标识 AI 参与部分。",
@@ -277,7 +277,25 @@
       "askDev": "哪些信息必须端侧处理？哪些可以上云？延迟预算是多少？误识别会造成什么后果？离线时如何降级？"
     },
     {
-      "id": "20261229-16-2026年最好的codingagen",
+      "id": "20261229-16-chinasdeepseekmays",
+      "category": "模型/新能力",
+      "badge": "模型迭代",
+      "title": "China’s DeepSeek May Start Charging Users for AI Chat Services, Report Says",
+      "source": {
+        "name": "Yicai Global",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0N0N2NzR041UnA3dWtOSVlYZXFQRGFDS2VsVTJCWWp2ZDBnQW9RdzlTdk5vYnpSMXFOWUpibHhsMHdOc0wyNDR1X1pmYk9PU2JYR3l2NFVnWFVhazhIVHpwTU13dDdnQzA0Ql9EaEw5YVd0M3VSc1I4OGJpSTY5a21qTVlXNklzXzBuRFhoa3FoeExNOEpzS2t3VDNLN3l4LXduUjlHVjJPdw?oc=5"
+      },
+      "publishedAt": "2026-12-22 19:10",
+      "score": 105,
+      "oneLine": "这类动态的重点是模型能力边界是否变化：更会推理、更会用工具、更懂多模态，还是成本/速度发生变化。",
+      "judgment": "模型新闻不要只看名字和榜单，要追问它新增了哪类真实任务能力，以及是否已经可用、可稳定复现。",
+      "capability": "模型能力通常体现在上下文长度、推理、工具调用、多模态输入输出、代码能力、成本和延迟这些维度。",
+      "boundary": "发布演示和真实产品可用性不是一回事；还要验证地区、价格、限流、幻觉率、失败恢复和数据安全。",
+      "pmInsight": "你可以把模型更新翻译成需求假设：哪些原来做不了的任务现在可能可做？哪些体验可以从人工流程变成 AI 协助？",
+      "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
+    },
+    {
+      "id": "20261229-17-2026年最好的codingagen",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "2026 年，最好的 Coding Agent，是让用户忘记 Coding 这件事",
@@ -295,7 +313,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261229-17-googledeepmind开始为g",
+      "id": "20261229-18-googledeepmind开始为g",
       "category": "模型/新能力",
       "badge": "模型迭代",
       "title": "Google DeepMind 开始为Gemini 上线密码分析防护，1 月 5 日起禁用政策明确禁止削弱主流加密",
@@ -313,7 +331,7 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20261229-18-刚刚geminihelium来了",
+      "id": "20261229-19-刚刚geminihelium来了",
       "category": "模型/新能力",
       "badge": "模型迭代",
       "title": "刚刚，Gemini Helium来了",
@@ -331,43 +349,7 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20261229-19-刚刚anthropic发布agent",
-      "category": "模型/新能力",
-      "badge": "模型迭代",
-      "title": "刚刚，Anthropic 发布 Agent 避坑指南！附官方「体检」Skill",
-      "source": {
-        "name": "CSDN博客",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kT1NrU3VIaEdKMkw1bEFaY2VLQVZNbE9XLWFsUGJGWnloYWt2UWk4aTltajNybjFmOHdoRXdkeWlWV1lBNVI0cExXZ0hzOUQ4Z2VCdUVSeGk0bGNyUXNtOFZZOGlocjNrbkZqNkhyT3g?oc=5"
-      },
-      "publishedAt": "2026-12-09 16:00",
-      "score": 96,
-      "oneLine": "这类动态的重点是模型能力边界是否变化：更会推理、更会用工具、更懂多模态，还是成本/速度发生变化。",
-      "judgment": "模型新闻不要只看名字和榜单，要追问它新增了哪类真实任务能力，以及是否已经可用、可稳定复现。",
-      "capability": "模型能力通常体现在上下文长度、推理、工具调用、多模态输入输出、代码能力、成本和延迟这些维度。",
-      "boundary": "发布演示和真实产品可用性不是一回事；还要验证地区、价格、限流、幻觉率、失败恢复和数据安全。",
-      "pmInsight": "你可以把模型更新翻译成需求假设：哪些原来做不了的任务现在可能可做？哪些体验可以从人工流程变成 AI 协助？",
-      "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
-    },
-    {
-      "id": "20261229-20-重磅anthropic公开agent",
-      "category": "模型/新能力",
-      "badge": "模型迭代",
-      "title": "重磅！Anthropic公开 Agent Harnesses 隐藏大坑！",
-      "source": {
-        "name": "搜狐网",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jQ2Z0cjdnYjU4VGdRbUpSNTlOV3d2R18tdXZ5MXNtT3dBclJueTJqXzhXU2h6dTVOWW56dnNDZFhrZkg1VzVqVHA1YnZCNHZvU0tJ?oc=5"
-      },
-      "publishedAt": "2026-12-12 16:00",
-      "score": 96,
-      "oneLine": "这类动态的重点是模型能力边界是否变化：更会推理、更会用工具、更懂多模态，还是成本/速度发生变化。",
-      "judgment": "模型新闻不要只看名字和榜单，要追问它新增了哪类真实任务能力，以及是否已经可用、可稳定复现。",
-      "capability": "模型能力通常体现在上下文长度、推理、工具调用、多模态输入输出、代码能力、成本和延迟这些维度。",
-      "boundary": "发布演示和真实产品可用性不是一回事；还要验证地区、价格、限流、幻觉率、失败恢复和数据安全。",
-      "pmInsight": "你可以把模型更新翻译成需求假设：哪些原来做不了的任务现在可能可做？哪些体验可以从人工流程变成 AI 协助？",
-      "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
-    },
-    {
-      "id": "20261229-21-破发不算最疼claudecode核心",
+      "id": "20261229-20-破发不算最疼claudecode核心",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "破发不算最疼，Claude Code 核心班底被 OpenAI 疯狂收割才是：Anthropic 的编程王座悬了？",
@@ -385,25 +367,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261229-22-anthropic更新claudec",
-      "category": "AI 编程",
-      "badge": "开发工具",
-      "title": "Anthropic 更新 Claude Code Projects，协调员可主动消息，线程支持只读分享",
-      "source": {
-        "name": "腾讯云",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92OXZNckdwYnh3ZTBnYmNuOENQR3ZCTDJoSnN4MjJXOEZDMWY4ekdsMmhHTFVUU2lYTmpTU2huOWs0amtzaXN0OGxzTVhWb1VwZjU3VXhBaGtHOVYxQlFycw?oc=5"
-      },
-      "publishedAt": "2026-11-14 16:00",
-      "score": 96,
-      "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
-      "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
-      "capability": "能力边界正在从“写一段代码”推进到“处理一个小任务”。真正要看的是它是否能稳定读懂上下文、定位文件、修改后自检。",
-      "boundary": "不能把它当成无人值守研发。复杂架构、隐私数据、生产发布、删除操作仍需要明确权限、检查点和人工确认。",
-      "pmInsight": "你可以开始把 PRD 写成可执行任务：目标、输入、验收条件、失败回退，而不是只写页面和功能点。",
-      "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
-    },
-    {
-      "id": "20261229-23-openailaunchesgpt6",
+      "id": "20261229-21-openailaunchesgpt6",
       "category": "模型/新能力",
       "badge": "模型迭代",
       "title": "OpenAI Launches GPT-6.2 Sol: Multimodal AI Model Released",
@@ -421,7 +385,7 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20261229-24-doubaoworkworkbudd",
+      "id": "20261229-22-doubaoworkworkbudd",
       "category": "模型/新能力",
       "badge": "模型迭代",
       "title": "Doubao Work, WorkBuddy & Qianwen Office Compete on the Same AI Office Track: Background-Hidden Large Models with Foreground-Shifted Access Entrances",
@@ -439,7 +403,7 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20261229-25-再见了cursorai创业的草莽时代",
+      "id": "20261229-23-再见了cursorai创业的草莽时代",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "再见了 Cursor，AI 创业的草莽时代结束了",
@@ -457,7 +421,25 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261229-26-马斯克把cursor干没了",
+      "id": "20261229-24-快了3到10倍但cursor没了马斯",
+      "category": "AI 编程",
+      "badge": "开发工具",
+      "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
+      "source": {
+        "name": "InfoQ.cn",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jaktUWUNQU1VHcmNTZTR1bmFnbG1KdmVGelpoQzJvdXlxRkJWYXRrNFVLcUM2d2xxdkFNWjl4T0ZWbTR5b2pTR3l0T2hNRktzYzE3TjA1TzM4ak9uTHc?oc=5"
+      },
+      "publishedAt": "2026-12-07 16:00",
+      "score": 94,
+      "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
+      "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
+      "capability": "能力边界正在从“写一段代码”推进到“处理一个小任务”。真正要看的是它是否能稳定读懂上下文、定位文件、修改后自检。",
+      "boundary": "不能把它当成无人值守研发。复杂架构、隐私数据、生产发布、删除操作仍需要明确权限、检查点和人工确认。",
+      "pmInsight": "你可以开始把 PRD 写成可执行任务：目标、输入、验收条件、失败回退，而不是只写页面和功能点。",
+      "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
+    },
+    {
+      "id": "20261229-25-马斯克把cursor干没了",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "马斯克，把“Cursor”干没了",
@@ -475,25 +457,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261229-27-马斯克出手了世界上再无cursor附",
-      "category": "AI 编程",
-      "badge": "开发工具",
-      "title": "马斯克出手了，世界上再无 Cursor！附最新保姆级教程",
-      "source": {
-        "name": "腾讯云",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45dlJ5UmlFRnc1N05fTUNkeERlQ1FHWmE5LTFfWHV0STMxREFHWHo2dUU3Q2xxVG04VUxMUWNNTk54VGpVTjNKOEJKaE9vdHdPZzJtdlNRdVB2YjlJTTRVSg?oc=5"
-      },
-      "publishedAt": "2026-12-01 16:00",
-      "score": 94,
-      "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
-      "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
-      "capability": "能力边界正在从“写一段代码”推进到“处理一个小任务”。真正要看的是它是否能稳定读懂上下文、定位文件、修改后自检。",
-      "boundary": "不能把它当成无人值守研发。复杂架构、隐私数据、生产发布、删除操作仍需要明确权限、检查点和人工确认。",
-      "pmInsight": "你可以开始把 PRD 写成可执行任务：目标、输入、验收条件、失败回退，而不是只写页面和功能点。",
-      "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
-    },
-    {
-      "id": "20261229-28-cursoralternatives",
+      "id": "20261229-26-cursoralternatives",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "Cursor Alternatives: 5 Picks, $0 to $200 After Grok Build",
@@ -511,7 +475,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261229-29-meta收购conductor云ag",
+      "id": "20261229-27-meta收购conductor云ag",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "Meta收购Conductor：云Agent竞争转向执行权与编排控制",
@@ -529,7 +493,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261229-30-aiagent技能skills的本质",
+      "id": "20261229-28-aiagent技能skills的本质",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "AI Agent技能（skills）的本质：可插拔能力单元的工程化范式",
@@ -547,7 +511,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261229-31-8bestaicodingagent",
+      "id": "20261229-29-8bestaicodingagent",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "8 Best AI Coding Agents In 2026 For Developers",
@@ -565,7 +529,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261229-32-早报gta6开售评分破纪录大疆多款相",
+      "id": "20261229-30-早报gta6开售评分破纪录大疆多款相",
       "category": "AI 硬件",
       "badge": "端侧 / 设备",
       "title": "早报｜GTA6开售，评分破纪录/大疆多款相机涨价/豆包工作三个月日活破800万",
@@ -583,7 +547,7 @@
       "askDev": "哪些信息必须端侧处理？哪些可以上云？延迟预算是多少？误识别会造成什么后果？离线时如何降级？"
     },
     {
-      "id": "20261229-33-amlogicedgeaidevel",
+      "id": "20261229-31-amlogicedgeaidevel",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "Amlogic Edge AI Developer Portal",
@@ -601,7 +565,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20261229-34-openaiannouncesgpt",
+      "id": "20261229-32-openaiannouncesgpt",
       "category": "模型/新能力",
       "badge": "模型迭代",
       "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
@@ -619,7 +583,7 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20261229-35-anthropic自曝上千claud",
+      "id": "20261229-33-anthropic自曝上千claud",
       "category": "模型/新能力",
       "badge": "模型迭代",
       "title": "Anthropic自曝上千Claude失控，人类喊停都没用",
@@ -637,7 +601,25 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20261229-36-给gemini道歉请自觉排队",
+      "id": "20261229-34-claude被指蓄意破坏ai研究",
+      "category": "模型/新能力",
+      "badge": "模型迭代",
+      "title": "Claude被指蓄意破坏AI研究",
+      "source": {
+        "name": "安全内参",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqdmxhRjlKVEs5VVF2MkpPaXRkRUQ1aGtBWUZtZFozVl82S0U2dkF4b0NNRVplOTBWX2FjbUdRb2RmYS1hX1U0VTEwUlA4QQ?oc=5"
+      },
+      "publishedAt": "2026-11-28 16:00",
+      "score": 87,
+      "oneLine": "这类动态的重点是模型能力边界是否变化：更会推理、更会用工具、更懂多模态，还是成本/速度发生变化。",
+      "judgment": "模型新闻不要只看名字和榜单，要追问它新增了哪类真实任务能力，以及是否已经可用、可稳定复现。",
+      "capability": "模型能力通常体现在上下文长度、推理、工具调用、多模态输入输出、代码能力、成本和延迟这些维度。",
+      "boundary": "发布演示和真实产品可用性不是一回事；还要验证地区、价格、限流、幻觉率、失败恢复和数据安全。",
+      "pmInsight": "你可以把模型更新翻译成需求假设：哪些原来做不了的任务现在可能可做？哪些体验可以从人工流程变成 AI 协助？",
+      "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
+    },
+    {
+      "id": "20261229-35-给gemini道歉请自觉排队",
       "category": "模型/新能力",
       "badge": "模型迭代",
       "title": "给Gemini道歉，请自觉排队",
@@ -653,6 +635,24 @@
       "boundary": "发布演示和真实产品可用性不是一回事；还要验证地区、价格、限流、幻觉率、失败恢复和数据安全。",
       "pmInsight": "你可以把模型更新翻译成需求假设：哪些原来做不了的任务现在可能可做？哪些体验可以从人工流程变成 AI 协助？",
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
+    },
+    {
+      "id": "20261229-36-deepmind推出geminiro",
+      "category": "AI 硬件",
+      "badge": "端侧 / 设备",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "source": {
+        "name": "InfoQ.cn",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4bjFjWmo1bW1scFctNS05aU5VWUhMZmhrcDFITWg2WGVLaDlRVjZnR3h2bkRaZjkzdWxmQmhqQzFoUkFha0QxTVhENVI1cGhsNUVVM0wtcXBkdFpVMXc?oc=5"
+      },
+      "publishedAt": "2026-12-05 16:00",
+      "score": 87,
+      "oneLine": "AI 硬件的价值不在于塞一个聊天入口，而在于设备能理解状态、场景、传感器和可执行动作。",
+      "judgment": "这是你软硬结合背景最该长期关注的方向：端侧、云端和设备上下文的分工，会直接决定体验是否可用。",
+      "capability": "端侧模型、传感器理解、语音交互和云端复杂推理正在组合成新的设备体验。",
+      "boundary": "功耗、散热、时延、离线、隐私、误触发和安全确认会限制真实落地，演示效果不能代表量产体验。",
+      "pmInsight": "做硬件 AI 需求时，先定义场景触发、设备状态、用户确认和失败回退，再讨论模型能力。",
+      "askDev": "哪些信息必须端侧处理？哪些可以上云？延迟预算是多少？误识别会造成什么后果？离线时如何降级？"
     }
   ],
   "deepDives": [
@@ -701,7 +701,7 @@
         "name": "Fortune",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUVg2c19ob0NJX2NQbkhOM3U3MEpIZm5KT1ItYzlERFhBQUpsQ3JQeGdqQnRqRUJPU2UtSF90TGF1UVlORHdoNGpqZW1qQUZza1ZmRlVpeWpLRmpVdEdocTF5N215UG05ZFFvTERPRWN3UTAzUm5kZjREYTR3WGUwbjFteDhUWDlraGNCOFJ6M1U2QWFaaVoxaXgzUG5SeEM2S3RWN0VmX2FQVF9EczItdnFMLV9ZUE00V0lJaHRDbFVCSHVpazlv?oc=5"
       },
-      "publishedAt": "2026-12-22 04:30",
+      "publishedAt": "2026-12-21 16:00",
       "score": 97,
       "oneLine": "AI 应用更新的核心不是“加了 AI”，而是它替用户完成了哪一步、在什么时机介入、用户如何控制。",
       "judgment": "产品经理要看的是任务链路是否真的变短，而不是宣传里的一次成功演示。",
@@ -722,7 +722,7 @@
       "title": "用真实素材验证一次影像 AI 边界",
       "time": "15 分钟",
       "why": "这能帮你区分 AI 适合做素材整理/包装，还是已经越界到虚构事实。",
-      "prompt": "基于这条影像 AI 动态：10 Best AI Video Generators (2026) Tested & Ranked\n请以运动相机素材为例，设计一个最小体验：输入是什么、AI 输出什么、哪些地方必须标识 AI 参与、用户如何撤回或修改、哪些操作绝不能默认自动执行。"
+      "prompt": "基于这条影像 AI 动态：Midjourney Pricing 2026: $10 to $120, No Free Trial\n请以运动相机素材为例，设计一个最小体验：输入是什么、AI 输出什么、哪些地方必须标识 AI 参与、用户如何撤回或修改、哪些操作绝不能默认自动执行。"
     }
   ],
   "sourcePolicy": [
