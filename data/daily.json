@@ -2,7 +2,7 @@
   "version": 2,
   "label": "AI Daily Brief",
   "date": "2027 年 1 月 1 日",
-  "updatedAt": "2027-01-01 07:09（北京时间）",
+  "updatedAt": "2027-01-01 13:24（北京时间）",
   "title": "今天值得关注的 AI 情报",
   "summary": "先扫快讯，再看重点判断。内容覆盖海外模型与产品、AI 编程、影像创作、AI 硬件和中文科技媒体信号。",
   "signals": [
@@ -349,7 +349,25 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20270101-20-破发不算最疼claudecode核心",
+      "id": "20270101-20-openaicodex编码智能体架构",
+      "category": "AI 编程",
+      "badge": "开发工具",
+      "title": "OpenAI Codex编码智能体架构全解析：从沙箱执行到第三方模型接入",
+      "source": {
+        "name": "CSDN",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jb1FyamcyVmt3cTB2QWpOckRhSGZsRkctaldTOFBPUXlKTjRhVVByVm1mNlBIdW5mNjNZTl9pYW5qTFRFZ09PenU4azdDTWpHSGJ2TnlveVYyUl8yOEFB?oc=5"
+      },
+      "publishedAt": "2026-12-14 21:25",
+      "score": 96,
+      "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
+      "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
+      "capability": "能力边界正在从“写一段代码”推进到“处理一个小任务”。真正要看的是它是否能稳定读懂上下文、定位文件、修改后自检。",
+      "boundary": "不能把它当成无人值守研发。复杂架构、隐私数据、生产发布、删除操作仍需要明确权限、检查点和人工确认。",
+      "pmInsight": "你可以开始把 PRD 写成可执行任务：目标、输入、验收条件、失败回退，而不是只写页面和功能点。",
+      "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
+    },
+    {
+      "id": "20270101-21-破发不算最疼claudecode核心",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "破发不算最疼，Claude Code 核心班底被 OpenAI 疯狂收割才是：Anthropic 的编程王座悬了？",
@@ -367,7 +385,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-21-claudecodemode教程js",
+      "id": "20270101-22-claudecodemode教程js",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "Claude Code Mode 教程：JS链式调用省55%上下文",
@@ -385,15 +403,15 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-22-anthropic为claudeco",
+      "id": "20270101-23-anthropic刚上市就遭失血cl",
       "category": "AI 编程",
       "badge": "开发工具",
-      "title": "Anthropic为Claude Code推出语音对话功能",
+      "title": "Anthropic刚上市就遭 “失血”！Claude Code核心再传跳槽OpenAI",
       "source": {
-        "name": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUNsNGIwampCQmNrMVVuU25UT0dibEhNV25DMVo3NG1iVmYtN0pHZ1o0dm9CV0M4eExBQnNtUFl3UVFYZFJSejFNTjliMEQzYjdkOHlSM1BuZFlueWR2MVliVHg4SjVCSDNxV0k2bDBvb215Q011NWlDdjR2U1Jsdw?oc=5"
+        "name": "www.caiwennews.com",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DRXR3dEZ6b0pUb245cDFubmFteXBNUzlmVUZRRWlCc2lEdjNzRUdwbjR3YkUxaHp0VjFRMVFmdWU1VXc1LUhEUWEzUEhISlBHazV2amstcVQ2bW9F?oc=5"
       },
-      "publishedAt": "2026-12-16 08:05",
+      "publishedAt": "2026-11-25 16:00",
       "score": 96,
       "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
       "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
@@ -403,7 +421,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-23-北美大豆包谷歌终于杀回ai牌桌中央",
+      "id": "20270101-24-北美大豆包谷歌终于杀回ai牌桌中央",
       "category": "模型/新能力",
       "badge": "模型迭代",
       "title": "「北美大豆包」谷歌，终于杀回 AI 牌桌中央",
@@ -421,7 +439,7 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20270101-24-doubaoworkworkbudd",
+      "id": "20270101-25-doubaoworkworkbudd",
       "category": "模型/新能力",
       "badge": "模型迭代",
       "title": "Doubao Work, WorkBuddy & Qianwen Office Compete on the Same AI Office Track: Background-Hidden Large Models with Foreground-Shifted Access Entrances",
@@ -439,7 +457,7 @@
       "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     },
     {
-      "id": "20270101-25-aiagentinstinctrol",
+      "id": "20270101-26-aiagentinstinctrol",
       "category": "AI 产品",
       "badge": "应用更新",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -457,7 +475,25 @@
       "askDev": "这个功能依赖哪些用户数据？结果如何解释？用户能否编辑/撤回？成本是否支持高频使用？"
     },
     {
-      "id": "20270101-26-再见了cursorai创业的草莽时代",
+      "id": "20270101-27-applesiriaiagentap",
+      "category": "AI 产品",
+      "badge": "应用更新",
+      "title": "Apple Siri AI Agent App Store: 0 Dates Confirmed",
+      "source": {
+        "name": "shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYXFqWERNdndONHNVeU9ScXQ2LVhndDVfQ3BqQjYyMmF2NGdlQWFDRjBrSmhKWUhzVTk2NFlFTHhYRGxKTDd1Zi00NTdLVmVoTGlPZzJ2aTBJcl9ZLUROem11dzg0Wjkwbm9CZC1Gc1VsSTRHcEF2a1F2dEdpTkxoX0lMRE0wWEdhcVE?oc=5"
+      },
+      "publishedAt": "2026-12-18 16:00",
+      "score": 95,
+      "oneLine": "AI 应用更新的核心不是“加了 AI”，而是它替用户完成了哪一步、在什么时机介入、用户如何控制。",
+      "judgment": "产品经理要看的是任务链路是否真的变短，而不是宣传里的一次成功演示。",
+      "capability": "AI 正在进入搜索、写作、设计、会议、浏览器和办公流，把理解、生成、调用工具组合成体验。",
+      "boundary": "如果用户不能理解输入范围、不能修改结果、不能拒绝主动建议，AI 功能很容易变成打扰或不可信。",
+      "pmInsight": "拆解竞品时用四问：用户任务是什么、AI 替哪一步、失败怎么纠正、隐私和成本怎么交代。",
+      "askDev": "这个功能依赖哪些用户数据？结果如何解释？用户能否编辑/撤回？成本是否支持高频使用？"
+    },
+    {
+      "id": "20270101-28-再见了cursorai创业的草莽时代",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "再见了 Cursor，AI 创业的草莽时代结束了",
@@ -475,7 +511,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-27-快了3到10倍但cursor没了马斯",
+      "id": "20270101-29-快了3到10倍但cursor没了马斯",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
@@ -493,7 +529,25 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-28-马斯克把cursor干没了",
+      "id": "20270101-30-cursor协调者模式深度解析ai如",
+      "category": "AI 编程",
+      "badge": "开发工具",
+      "title": "Cursor协调者模式深度解析：AI如何变身技术主管，自主拆解并行重构代码",
+      "source": {
+        "name": "CSDN",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CaHBRQU9UdG8ybmVtTDd2VnFLLXo1cWZYUTdWYV9rd09DVUd2SU1UOXVnQy1NRjExeUtRYlRHN2Q4LVlJUGZZOEhDTlRpWDF5clNDRzIySkJnZDNvRWY0?oc=5"
+      },
+      "publishedAt": "2026-11-24 04:22",
+      "score": 94,
+      "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
+      "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
+      "capability": "能力边界正在从“写一段代码”推进到“处理一个小任务”。真正要看的是它是否能稳定读懂上下文、定位文件、修改后自检。",
+      "boundary": "不能把它当成无人值守研发。复杂架构、隐私数据、生产发布、删除操作仍需要明确权限、检查点和人工确认。",
+      "pmInsight": "你可以开始把 PRD 写成可执行任务：目标、输入、验收条件、失败回退，而不是只写页面和功能点。",
+      "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
+    },
+    {
+      "id": "20270101-31-马斯克把cursor干没了",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "马斯克，把“Cursor”干没了",
@@ -511,15 +565,15 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-29-马斯克出手了世界上再无cursor附",
+      "id": "20270101-32-bestaicodingtoolsi",
       "category": "AI 编程",
       "badge": "开发工具",
-      "title": "马斯克出手了，世界上再无 Cursor！附最新保姆级教程",
+      "title": "Best AI Coding Tools in 2026: A Data-Driven Comparison",
       "source": {
-        "name": "腾讯新闻",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yOTRVN3VsQnA5bWxranR1cEprbDR3NDJkR0YxZnYzSl83cEo2RjZfeUVLSnY2NkNNSmM5RktRNzVGVFlNcmp6LXNxeDh0Y3dPR1k4alFn?oc=5"
+        "name": "SQ Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GeERUVkhTV0ZzUmFhVTYybDdyR1hkX19NWDktM1ZTSkNab3ZqVVBzeHpFZXRjbktuZl9QZ1ZlVUtjZ2FqdHhJTFF0MHQzYmMzQjVydTl1VkFQZw?oc=5"
       },
-      "publishedAt": "2026-12-01 16:00",
+      "publishedAt": "2026-12-26 19:40",
       "score": 94,
       "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
       "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
@@ -529,7 +583,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-30-cursoralternatives",
+      "id": "20270101-33-cursoralternatives",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "Cursor Alternatives: 5 Picks, $0 to $200 After Grok Build",
@@ -547,25 +601,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-31-codingagent为何偏爱nod",
-      "category": "AI 编程",
-      "badge": "开发工具",
-      "title": "Coding Agent为何偏爱Node.js？技术栈选择深度解析",
-      "source": {
-        "name": "CSDN",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtX0JoT1V4LTFYT19IQ2dvQU1GSHNaNlV1UWs1SDFVX25RWHVQSTJocDRqZEc4ZE9sS3ZxcnVSYV9ZZVk0X2JUOVFhUDliNXNfalQ5VGd3X0RXYXF1MldJ?oc=5"
-      },
-      "publishedAt": "2026-11-24 08:05",
-      "score": 93,
-      "oneLine": "AI 编程工具继续从代码补全走向任务执行：理解目标、改文件、跑验证、解释过程会变成基本能力。",
-      "judgment": "这类更新最值得产品经理关注，因为它能把需求讨论更快变成可演示原型；但也会放大错误执行、权限和验收问题。",
-      "capability": "能力边界正在从“写一段代码”推进到“处理一个小任务”。真正要看的是它是否能稳定读懂上下文、定位文件、修改后自检。",
-      "boundary": "不能把它当成无人值守研发。复杂架构、隐私数据、生产发布、删除操作仍需要明确权限、检查点和人工确认。",
-      "pmInsight": "你可以开始把 PRD 写成可执行任务：目标、输入、验收条件、失败回退，而不是只写页面和功能点。",
-      "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
-    },
-    {
-      "id": "20270101-32-meta收购conductor云ag",
+      "id": "20270101-34-meta收购conductor云ag",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "Meta收购Conductor：云Agent竞争转向执行权与编排控制",
@@ -583,7 +619,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-33-8bestaicodingagent",
+      "id": "20270101-35-8bestaicodingagent",
       "category": "AI 编程",
       "badge": "开发工具",
       "title": "8 Best AI Coding Agents In 2026 For Developers",
@@ -601,7 +637,7 @@
       "askDev": "这个 Agent 最多能操作哪些文件/系统？每一步如何留痕？测试失败时会停止还是继续？人工确认点放在哪里？"
     },
     {
-      "id": "20270101-34-早报gta6开售评分破纪录大疆多款相",
+      "id": "20270101-36-早报gta6开售评分破纪录大疆多款相",
       "category": "AI 硬件",
       "badge": "端侧 / 设备",
       "title": "早报｜GTA6开售，评分破纪录/大疆多款相机涨价/豆包工作三个月日活破800万",
@@ -617,42 +653,6 @@
       "boundary": "功耗、散热、时延、离线、隐私、误触发和安全确认会限制真实落地，演示效果不能代表量产体验。",
       "pmInsight": "做硬件 AI 需求时，先定义场景触发、设备状态、用户确认和失败回退，再讨论模型能力。",
       "askDev": "哪些信息必须端侧处理？哪些可以上云？延迟预算是多少？误识别会造成什么后果？离线时如何降级？"
-    },
-    {
-      "id": "20270101-35-openaiannouncesgpt",
-      "category": "模型/新能力",
-      "badge": "模型迭代",
-      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-      "source": {
-        "name": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5"
-      },
-      "publishedAt": "2026-12-11 16:00",
-      "score": 87,
-      "oneLine": "这类动态的重点是模型能力边界是否变化：更会推理、更会用工具、更懂多模态，还是成本/速度发生变化。",
-      "judgment": "模型新闻不要只看名字和榜单，要追问它新增了哪类真实任务能力，以及是否已经可用、可稳定复现。",
-      "capability": "模型能力通常体现在上下文长度、推理、工具调用、多模态输入输出、代码能力、成本和延迟这些维度。",
-      "boundary": "发布演示和真实产品可用性不是一回事；还要验证地区、价格、限流、幻觉率、失败恢复和数据安全。",
-      "pmInsight": "你可以把模型更新翻译成需求假设：哪些原来做不了的任务现在可能可做？哪些体验可以从人工流程变成 AI 协助？",
-      "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
-    },
-    {
-      "id": "20270101-36-anthropic自曝上千claud",
-      "category": "模型/新能力",
-      "badge": "模型迭代",
-      "title": "Anthropic自曝上千Claude失控，人类喊停都没用",
-      "source": {
-        "name": "36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtdWJPbW1vM2ZneUlUclZDSkdjWXdCOUlIZTA5bUJfOTJUVmcxNUR1YWc2c0REZzdqWTB5SEdUQi1Ubm1DSnVHSW5xa1Y1Zw?oc=5"
-      },
-      "publishedAt": "2026-12-10 16:00",
-      "score": 87,
-      "oneLine": "这类动态的重点是模型能力边界是否变化：更会推理、更会用工具、更懂多模态，还是成本/速度发生变化。",
-      "judgment": "模型新闻不要只看名字和榜单，要追问它新增了哪类真实任务能力，以及是否已经可用、可稳定复现。",
-      "capability": "模型能力通常体现在上下文长度、推理、工具调用、多模态输入输出、代码能力、成本和延迟这些维度。",
-      "boundary": "发布演示和真实产品可用性不是一回事；还要验证地区、价格、限流、幻觉率、失败恢复和数据安全。",
-      "pmInsight": "你可以把模型更新翻译成需求假设：哪些原来做不了的任务现在可能可做？哪些体验可以从人工流程变成 AI 协助？",
-      "askDev": "这个模型相对现有方案强在哪个指标？API 是否可用？成本/延迟能否支撑高频使用？失败时如何检测和兜底？"
     }
   ],
   "deepDives": [
